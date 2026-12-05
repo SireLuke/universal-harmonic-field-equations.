@@ -30,4 +30,4 @@ A Fermi-inspired diagnostic maps \(\Delta E_i=D_i-H_i\) to occupancy \(n_i\) and
 
 The formulas are a versioned mathematical proposal. Software conformance tests can establish that an implementation follows this specification; they do not establish empirical physical validity. Legacy integral and boundary operators are retained but clearly marked pending dimensional analysis and validation.
 
-The canonical repo name currently includes a trailing period: `univeral-harmonic-field-equations.`.
+The canonical repo name currently includes a trailing period: `universal-harmonic-field-equations.`.
